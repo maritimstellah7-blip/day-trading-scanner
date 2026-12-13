@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "day-trading-scanner"
+version = "0.1.0"
+description = "A Python CLI for screening intraday market opportunities"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "pandas>=2.2",
+  "rich>=13.9",
+  "typer>=0.15",
+  "yfinance>=0.2.54",
+]
+
+[project.scripts]
+day-trader = "day_trading_scanner.cli:app"
+
+[tool.setuptools.packages.find]
+include = ["day_trading_scanner*"]
